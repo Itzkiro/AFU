@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//America First United//Live Stream Invite//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:afunited-20260502T120000-americafirstunited-com
+DTSTAMP:20260428T070800Z
+DTSTART;TZID=America/New_York:20260502T120000
+DTEND;TZID=America/New_York:20260502T210000
+SUMMARY:America First United Live Stream
+DESCRIPTION:Join the live stream at https://americafirstunited.com/live-stream
+LOCATION:Online
+URL:https://americafirstunited.com/live-stream
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+END:VCALENDAR
